@@ -1,5 +1,5 @@
 /* ============================================================
-   DR. FIDHA HAMZA & DR. MOHAMMED MUSTHAFA SAGAR — WEDDING INVITATION
+   DR. MOHAMMED MUSTHAFA SAGAR & DR. FIDHA HAMZA — WEDDING INVITATION
    Vanilla JS — gate intro, countdown, scroll reveals,
    floating particles, background music
    ============================================================ */
