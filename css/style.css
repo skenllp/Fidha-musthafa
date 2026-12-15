@@ -1619,10 +1619,10 @@ img, svg { display: block; max-width: 100%; }
 }
 .compliments__list li {
   font-family: var(--font-display);
-  font-size: clamp(1rem, 2.5vw, 1.2rem);
-  letter-spacing: .08em;
+  font-size: clamp(.85rem, 2vw, 1rem);
+  letter-spacing: .05em;
   color: var(--ink);
-  padding: .3em 0;
+  padding: .25em 0;
 }
 .compliments__list li + li::before {
   content: '';
