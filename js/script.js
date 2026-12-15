@@ -88,9 +88,9 @@
   }
 
   /* ----------------------------------------------------------------
-     COUNTDOWN — Reception: 17 January 2027, 4:00 PM IST
+     COUNTDOWN — Wedding reception: 17 January 2027, 4:00 PM IST
      ---------------------------------------------------------------- */
-  var NIKKAH_DATE = new Date("2027-01-17T16:00:00+05:30");
+  var RECEPTION_DATE = new Date("2027-01-17T16:00:00+05:30");
 
   var elDays  = document.getElementById("cd-days");
   var elHours = document.getElementById("cd-hours");
@@ -103,7 +103,7 @@
 
   function tickCountdown() {
     var now  = new Date();
-    var diff = NIKKAH_DATE.getTime() - now.getTime();
+    var diff = RECEPTION_DATE.getTime() - now.getTime();
 
     if (diff <= 0) {
       elDays.textContent  = "00";

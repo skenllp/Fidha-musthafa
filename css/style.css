@@ -318,7 +318,7 @@ img, svg { display: block; max-width: 100%; }
 }
 .gate.is-open .gate__content { opacity: 0; transform: translateY(-18px); }
 
-.gate__nikkah-label {
+.gate__reception-label {
   font-family: var(--font-script);
   letter-spacing: .5em;
   text-transform: uppercase;
@@ -557,7 +557,7 @@ img, svg { display: block; max-width: 100%; }
   text-shadow: 0 0 28px rgba(169,129,47,.4);
 }
 
-.hero__nikkah {
+.hero__reception {
   font-family: var(--font-display);
   letter-spacing: .48em;
   text-transform: uppercase;
@@ -1066,7 +1066,7 @@ img, svg { display: block; max-width: 100%; }
   color: var(--ink);
   margin: 0 0 .1em;
 }
-.event-card__nikah {
+.event-card__reception {
   display: inline-block;
   font-family: var(--font-display);
   font-size: .84rem;
@@ -1650,7 +1650,7 @@ img, svg { display: block; max-width: 100%; }
   margin: 0 0 .15em;
 }
 .footer .amp { color: var(--gold); }
-.footer__nikkah {
+.footer__reception {
   font-family: var(--font-display);
   letter-spacing: .5em;
   text-transform: uppercase;
@@ -1742,7 +1742,7 @@ a:focus-visible, button:focus-visible {
 @media (max-width: 480px) {
   .gate__names         { font-size: 1.65rem; line-height: 1.15; }
   .gate__names .amp    { font-size: .6em; margin: .05em 0; }
-  .gate__nikkah-label  { margin-bottom: .9em; }
+  .gate__reception-label  { margin-bottom: .9em; }
   .section             { padding-inline: 1.1rem; }
   .hero__name-line     { font-size: clamp(1.4rem, 5.8vw, 1.9rem); line-height: 1.18; }
   .hero__eyebrow       { text-wrap: balance; }
