@@ -350,7 +350,7 @@ img, svg { display: block; max-width: 100%; }
 .gate__names {
   font-family: var(--font-hero);
   font-weight: 400;
-  font-size: clamp(1.9rem, 6.2vw, 3.4rem);
+  font-size: clamp(1.6rem, 4.8vw, 2.7rem);
   color: #fff;
   margin: 0 0 .15em;
   letter-spacing: .01em;
@@ -361,6 +361,7 @@ img, svg { display: block; max-width: 100%; }
 }
 
 .gate__name-line { display: block; text-wrap: balance; }
+.gate__name-line:first-child { white-space: nowrap; font-size: .88em; }
 .gate__names .amp { display: block; font-size: .7em; line-height: 1.1; color: var(--gold-soft); }
 
 .gate__title {
@@ -535,7 +536,7 @@ img, svg { display: block; max-width: 100%; }
 
 .hero__name-line {
   font-family: var(--font-hero);
-  font-size: clamp(1.75rem, 4.6vw, 3.25rem);
+  font-size: clamp(1.5rem, 3.8vw, 2.65rem);
   text-align: center;
   text-wrap: balance;
   font-weight: 400;
@@ -1735,16 +1736,15 @@ a:focus-visible, button:focus-visible {
    ============================================================ */
 @media (max-width: 600px) {
   .nb { display: inline; }
-  .gate__names .nb,
   .couple-card__name .nb { display: block; }
 }
 
 @media (max-width: 480px) {
-  .gate__names         { font-size: 2rem; line-height: 1.15; }
+  .gate__names         { font-size: 1.65rem; line-height: 1.15; }
   .gate__names .amp    { font-size: .6em; margin: .05em 0; }
   .gate__nikkah-label  { margin-bottom: .9em; }
   .section             { padding-inline: 1.1rem; }
-  .hero__name-line     { font-size: clamp(1.6rem, 6.8vw, 2.2rem); line-height: 1.18; }
+  .hero__name-line     { font-size: clamp(1.4rem, 5.8vw, 1.9rem); line-height: 1.18; }
   .hero__eyebrow       { text-wrap: balance; }
   .hero__amp-line      { font-size: 1.35rem; }
   .hero__translit      { margin-bottom: 1.1rem; }
@@ -1756,7 +1756,7 @@ a:focus-visible, button:focus-visible {
 }
 
 @media (max-height: 700px) {
-  .hero__name-line { font-size: clamp(1.6rem, 4.2vw, 2.75rem); }
+  .hero__name-line { font-size: clamp(1.4rem, 3.5vw, 2.4rem); }
   .hero__amp-line  { font-size: clamp(1.2rem, 3vw, 1.9rem); }
   .hero__translit  { margin-bottom: 1rem; }
   .hero__eyebrow   { margin-bottom: .75rem; }
